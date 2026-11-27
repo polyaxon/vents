@@ -1,5 +1,5 @@
 NAME = "vents"
-VERSION = "0.13.0"
+VERSION = "0.13.1"
 DESC = "Open source connections, integrations, alerting, and notification library."
 URL = "https://github.com/mmourafiq/vents"
 AUTHOR = "Mourad Mourafiq"
