@@ -1,7 +1,7 @@
 import abc
 from typing import TYPE_CHECKING, Any, Dict, Optional
 
-from clipped.compact.pydantic import PrivateAttr
+from clipped.compact.pydantic import ConfigDict, PrivateAttr
 from clipped.config.schema import BaseSchemaModel
 from clipped.utils.requests import create_session, safe_request
 
@@ -14,8 +14,7 @@ if TYPE_CHECKING:
 class BaseService(BaseSchemaModel):
     _session: Optional[Any] = PrivateAttr(default=None)
 
-    class Config:
-        extra = "allow"
+    model_config = ConfigDict(extra="allow")
 
     @classmethod
     def load_from_catalog(
